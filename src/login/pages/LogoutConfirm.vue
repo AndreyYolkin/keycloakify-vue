@@ -64,7 +64,7 @@ const { url, client, logoutConfirm } = kcContext;
         </div>
       </form>
       <div id="kc-info-message">
-        <p v-if="!logoutConfirm.skipLink && client.baseUrl">
+        <p v-if="!logoutConfirm.skipLink && client?.baseUrl">
           <a :href="client.baseUrl"><component :is="props.i18n.msg('backToApplication')" /></a>
         </p>
       </div>
