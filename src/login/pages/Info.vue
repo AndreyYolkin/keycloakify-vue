@@ -52,7 +52,7 @@ const bodyHtml = computed(() => {
         <p v-else-if="actionUri">
           <a :href="actionUri"><component :is="props.i18n.msg('proceedWithAction')" /></a>
         </p>
-        <p v-else-if="client.baseUrl">
+        <p v-else-if="client?.baseUrl">
           <a :href="client.baseUrl"><component :is="props.i18n.msg('backToApplication')" /></a>
         </p>
       </template>
