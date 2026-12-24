@@ -98,11 +98,12 @@ export function useScript(params: { authButtonId: string; kcContext: KcContextLi
           return;
         }
 
-        stopWatch();
-
         await waitForElementMountedOnDom({
           elementId: authButtonId,
         });
+
+        // Only after an await: with `immediate` the callback runs before `stopWatch` is assigned
+        stopWatch();
 
         insertScriptTags();
       },
